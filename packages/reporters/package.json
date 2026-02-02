@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "@ip2m/reporters",
   "version": "0.1.0",
   "type": "module",
@@ -21,7 +21,7 @@
     "@ip2m/policy-graph": "workspace:*",
     "puppeteer": "^21.5.0",
     "handlebars": "^4.7.0",
-    "jspdf": "^2.5.0",
+    "jspdf": "^4.1.0",
     "html-pdf-node": "^1.0.8",
     "docx": "^8.5.0",
     "xlsx": "^0.18.0"
