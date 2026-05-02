@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "@ip2m/policy-graph",
   "version": "0.1.0",
   "type": "module",
@@ -19,7 +19,7 @@
   "dependencies": {
     "@ip2m/core": "workspace:*",
     "zod": "^3.22.0",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/uuid": "^9.0.0",
