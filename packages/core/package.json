@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "@ip2m/core",
   "version": "0.1.0",
   "type": "module",
@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "zod": "^3.22.0",
-    "uuid": "^9.0.0",
+    "uuid": "^14.0.0",
     "better-sqlite3": "^9.4.0"
   },
   "devDependencies": {
